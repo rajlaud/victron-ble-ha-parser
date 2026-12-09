@@ -667,6 +667,11 @@ class VictronBluetoothDeviceData(BluetoothData):
 
 def _enum_to_lowercase(enum_value: Enum | None) -> str | None:
     """Convert an enum value to a lowercase string."""
-    if enum_value == "unknown":
+    if enum_value is None or enum_value == "unknown":
         return None
-    return enum_value.name.lower() if enum_value is not None else None
+    # victron-ble returns synthetic members (e.g. OffReason.UNKNOWN_512) for
+    # values it does not recognize; these are not valid enum sensor options.
+    if enum_value.name not in type(enum_value).__members__:
+        _LOGGER.debug("Unrecognized %r", enum_value)
+        return None
+    return enum_value.name.lower()

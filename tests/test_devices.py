@@ -192,3 +192,17 @@ class TestInvalidAdvertisementKey:
         """validate_advertisement_key() returns False for invalid key strings."""
         device = VictronBluetoothDeviceData(key)
         assert device.validate_advertisement_key(_BATTERY_MONITOR_ADV) is False
+
+
+def test_unrecognized_off_reason_reported_as_none() -> None:
+    """Off-reason values unknown to victron-ble must not break other sensors."""
+    # dc_dc_converter advertisement re-encrypted with off_reason 0x200
+    advertisement = bytes.fromhex("1000c0a304121d64ca8d442b90bb5f688cba")
+    device = VictronBluetoothDeviceData(DEVICES["dc_dc_converter"]["key"])
+    update = device.update(make_service_info_with_data(advertisement))
+
+    values = {
+        key.key: value.native_value for key, value in update.entity_values.items()
+    }
+    assert values["off_reason"] is None
+    assert values["input_voltage"] == 13.15

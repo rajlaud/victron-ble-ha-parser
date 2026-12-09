@@ -33,7 +33,7 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install -e .
-        pip install flake8 black mypy pytest
+        pip install flake8 black mypy pytest "syrupy>=6"
 
     - name: Lint with flake8
       run: |
@@ -52,7 +52,7 @@ jobs:
 
     - name: Test with pytest
       run: |
-        pytest -v --tb=short || echo "No tests found yet"
+        pytest -v --tb=short
 
   build:
     runs-on: ubuntu-latest
