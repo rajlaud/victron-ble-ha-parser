@@ -73,6 +73,13 @@ DEVICES = {
         "advertisement": "100250c00100000100000000ffb400b007003421c8485300",
         "key": "0123456789abcdef0123456789abcdef",
     },
+    # Multi RS Solar 48V/6000VA/100A (record type 0x0B): real-world decrypted
+    # payload from a PMR482602020, re-encrypted with a test key.
+    "multi_rs": {
+        "name": "Multi RS Solar",
+        "advertisement": "100042a40b785601d3348d74287d8e147fd9cfe586a899f9",
+        "key": "0123456789abcdef0123456789abcdef",
+    },
 }
 
 
