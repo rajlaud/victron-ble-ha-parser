@@ -1333,6 +1333,250 @@
     title=None,
   )
 # ---
+# name: TestDeviceSensors.test_sensors[multi_rs]
+  SensorUpdate(
+    binary_entity_descriptions=dict({
+    }),
+    binary_entity_values=dict({
+    }),
+    devices=dict({
+      None: SensorDeviceInfo(
+        hw_version=None,
+        manufacturer='Victron Energy BV',
+        model='MultiRS',
+        name='Multi RS Solar',
+        sw_version=None,
+      ),
+    }),
+    entity_descriptions=dict({
+      DeviceKey(
+        device_id=None,
+        key='signal_strength',
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.SIGNAL_STRENGTH: 'signal_strength'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key='signal_strength',
+        ),
+        native_unit_of_measurement=<Units.SIGNAL_STRENGTH_DECIBELS_MILLIWATT: 'dBm'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_IN_POWER: 'ac_in_power'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.POWER: 'power'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_IN_POWER: 'ac_in_power'>,
+        ),
+        native_unit_of_measurement=<Units.POWER_WATT: 'W'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_IN_STATE: 'ac_in_state'>,
+      ): SensorDescription(
+        device_class=None,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_IN_STATE: 'ac_in_state'>,
+        ),
+        native_unit_of_measurement=None,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_OUT_POWER: 'ac_out_power'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.POWER: 'power'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_OUT_POWER: 'ac_out_power'>,
+        ),
+        native_unit_of_measurement=<Units.POWER_WATT: 'W'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.BATTERY_CURRENT: 'battery_current'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.CURRENT: 'current'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.BATTERY_CURRENT: 'battery_current'>,
+        ),
+        native_unit_of_measurement=<Units.ELECTRIC_CURRENT_AMPERE: 'A'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.BATTERY_VOLTAGE: 'battery_voltage'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.VOLTAGE: 'voltage'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.BATTERY_VOLTAGE: 'battery_voltage'>,
+        ),
+        native_unit_of_measurement=<Units.ELECTRIC_POTENTIAL_VOLT: 'V'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.CHARGER_ERROR: 'charger_error'>,
+      ): SensorDescription(
+        device_class=None,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.CHARGER_ERROR: 'charger_error'>,
+        ),
+        native_unit_of_measurement=None,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.DEVICE_STATE: 'device_state'>,
+      ): SensorDescription(
+        device_class=None,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.DEVICE_STATE: 'device_state'>,
+        ),
+        native_unit_of_measurement=None,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.SOLAR_POWER: 'solar_power'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.POWER: 'power'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.SOLAR_POWER: 'solar_power'>,
+        ),
+        native_unit_of_measurement=<Units.POWER_WATT: 'W'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.YIELD_TODAY: 'yield_today'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.ENERGY: 'energy'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.YIELD_TODAY: 'yield_today'>,
+        ),
+        native_unit_of_measurement=<Units.ENERGY_WATT_HOUR: 'Wh'>,
+      ),
+    }),
+    entity_values=dict({
+      DeviceKey(
+        device_id=None,
+        key='signal_strength',
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key='signal_strength',
+        ),
+        name='Signal Strength',
+        native_value=-60,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_IN_POWER: 'ac_in_power'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_IN_POWER: 'ac_in_power'>,
+        ),
+        name='Ac In Power',
+        native_value=0,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_IN_STATE: 'ac_in_state'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_IN_STATE: 'ac_in_state'>,
+        ),
+        name='Ac In State',
+        native_value='not_connected',
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.AC_OUT_POWER: 'ac_out_power'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.AC_OUT_POWER: 'ac_out_power'>,
+        ),
+        name='Ac Out Power',
+        native_value=-4,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.BATTERY_CURRENT: 'battery_current'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.BATTERY_CURRENT: 'battery_current'>,
+        ),
+        name='Battery Current',
+        native_value=-0.3,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.BATTERY_VOLTAGE: 'battery_voltage'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.BATTERY_VOLTAGE: 'battery_voltage'>,
+        ),
+        name='Battery Voltage',
+        native_value=53.19,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.CHARGER_ERROR: 'charger_error'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.CHARGER_ERROR: 'charger_error'>,
+        ),
+        name='Charger Error',
+        native_value='no_error',
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.DEVICE_STATE: 'device_state'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.DEVICE_STATE: 'device_state'>,
+        ),
+        name='Device State',
+        native_value='inverting',
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.SOLAR_POWER: 'solar_power'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.SOLAR_POWER: 'solar_power'>,
+        ),
+        name='Solar Power',
+        native_value=0,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.YIELD_TODAY: 'yield_today'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.YIELD_TODAY: 'yield_today'>,
+        ),
+        name='Yield Today',
+        native_value=990,
+      ),
+    }),
+    events=dict({
+    }),
+    title=None,
+  )
+# ---
 # name: TestDeviceSensors.test_sensors[orion_xs]
   SensorUpdate(
     binary_entity_descriptions=dict({
