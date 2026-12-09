@@ -68,6 +68,11 @@ DEVICES = {
         "advertisement": "1000d0a10a341211ae1f956442c38567a6edf405f8a360e7",
         "key": "112233445566778899aabbccddeeff00",
     },
+    "solar_sense": {
+        "name": "SolarSense 750",
+        "advertisement": "100250c00100000100000000ffb400b007003421c8485300",
+        "key": "0123456789abcdef0123456789abcdef",
+    },
 }
 
 
@@ -206,3 +211,13 @@ def test_unrecognized_off_reason_reported_as_none() -> None:
     }
     assert values["off_reason"] is None
     assert values["input_voltage"] == 13.15
+
+
+@pytest.mark.parametrize(
+    "key", ["0123456789abcdef0123456789abcdef", "ff23456789abcdef0123456789abcdef"]
+)
+def test_solar_sense_accepts_any_well_formed_key(key: str) -> None:
+    """SolarSense advertisements are unencrypted, so no key check byte applies."""
+    # Real SolarSense 750 capture contributed in PR #19
+    advertisement = bytes.fromhex("100050c0ffc20c010514000400000020000000c0cac61afc")
+    assert VictronBluetoothDeviceData(key).validate_advertisement_key(advertisement)

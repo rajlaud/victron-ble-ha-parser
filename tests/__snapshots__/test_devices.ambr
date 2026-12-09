@@ -1955,6 +1955,140 @@
     title=None,
   )
 # ---
+# name: TestDeviceSensors.test_sensors[solar_sense]
+  SensorUpdate(
+    binary_entity_descriptions=dict({
+    }),
+    binary_entity_values=dict({
+    }),
+    devices=dict({
+      None: SensorDeviceInfo(
+        hw_version=None,
+        manufacturer='Victron Energy BV',
+        model='SolarSense',
+        name='SolarSense 750',
+        sw_version=None,
+      ),
+    }),
+    entity_descriptions=dict({
+      DeviceKey(
+        device_id=None,
+        key='signal_strength',
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.SIGNAL_STRENGTH: 'signal_strength'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key='signal_strength',
+        ),
+        native_unit_of_measurement=<Units.SIGNAL_STRENGTH_DECIBELS_MILLIWATT: 'dBm'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.IRRADIANCE: 'irradiance'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.IRRADIANCE: 'irradiance'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.IRRADIANCE: 'irradiance'>,
+        ),
+        native_unit_of_measurement=<Units.IRRADIATION_WATTS_PER_SQUARE_METER: 'W/m²'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.PANEL_TEMPERATURE: 'panel_temperature'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.TEMPERATURE: 'temperature'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.PANEL_TEMPERATURE: 'panel_temperature'>,
+        ),
+        native_unit_of_measurement=<Units.TEMP_CELSIUS: '°C'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.SOLAR_POWER: 'solar_power'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.POWER: 'power'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.SOLAR_POWER: 'solar_power'>,
+        ),
+        native_unit_of_measurement=<Units.POWER_WATT: 'W'>,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.YIELD_TODAY: 'yield_today'>,
+      ): SensorDescription(
+        device_class=<SensorDeviceClass.ENERGY: 'energy'>,
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.YIELD_TODAY: 'yield_today'>,
+        ),
+        native_unit_of_measurement=<Units.ENERGY_WATT_HOUR: 'Wh'>,
+      ),
+    }),
+    entity_values=dict({
+      DeviceKey(
+        device_id=None,
+        key='signal_strength',
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key='signal_strength',
+        ),
+        name='Signal Strength',
+        native_value=-60,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.IRRADIANCE: 'irradiance'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.IRRADIANCE: 'irradiance'>,
+        ),
+        name='Irradiance',
+        native_value=850.0,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.PANEL_TEMPERATURE: 'panel_temperature'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.PANEL_TEMPERATURE: 'panel_temperature'>,
+        ),
+        name='Panel Temperature',
+        native_value=20.0,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.SOLAR_POWER: 'solar_power'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.SOLAR_POWER: 'solar_power'>,
+        ),
+        name='Solar Power',
+        native_value=180,
+      ),
+      DeviceKey(
+        device_id=None,
+        key=<Keys.YIELD_TODAY: 'yield_today'>,
+      ): SensorValue(
+        device_key=DeviceKey(
+          device_id=None,
+          key=<Keys.YIELD_TODAY: 'yield_today'>,
+        ),
+        name='Yield Today',
+        native_value=1230,
+      ),
+    }),
+    events=dict({
+    }),
+    title=None,
+  )
+# ---
 # name: TestDeviceSensors.test_sensors[vebus]
   SensorUpdate(
     binary_entity_descriptions=dict({
